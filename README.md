@@ -109,14 +109,14 @@ Adjust the folders to match your repository.
 
 | Evidence | Preview |
 |---|---|
-| Form linked to the campaign | ![Form linked to campaign](screenshots/Form_Link_to_Campaign.png) |
-| Form filled on the live website | ![Website form](screenshots/Contact_section_on_your_live_Netlify_site_with_the_form_filled_in_and_the_URL_visible.png) |
-| Thank-you message after submit | ![Thank you](screenshots/Form_Submitted_Thank_You_Message.png) |
-| HubSpot contact record | ![Contact record](screenshots/Contact_Record.png) |
-| Form submission activity | ![Form submission](screenshots/Contact_Record_Form_Submission_Activity.png) |
-| ChatGPT cannot find the contact | ![ChatGPT](screenshots/Chatgpt_Prompt_paste_screenshot.png) |
-| Single screenshot: contact, website form and AI | ![Single screenshot](screenshots/Contact_Record_Chatgpt_and_Website_Form.png) |
-| HubSpot contact and AI side by side | ![Side by side](screenshots/Side_by_Side_Screenshot.png) |
+| Form linked to the campaign | <img width="1917" height="1077" alt="Form Link to Campaign" src="https://github.com/user-attachments/assets/f68ccb1c-2cab-4bfb-98d3-6e01c5c6321e" /> |
+| Form filled on the live website | <img width="1917" height="1077" alt="Contact section on your live Netlify site with the form filled in and the URL visible" src="https://github.com/user-attachments/assets/9a0b51f7-8fee-4e93-96f1-254dd75ea39f" /> |
+| Thank-you message after submit | <img width="1917" height="1077" alt="Form Submitted Thank You Message" src="https://github.com/user-attachments/assets/c8f347b0-ca3e-4cd3-aab1-6c525b9a492e" /> |
+| HubSpot contact record | <img width="1917" height="1077" alt="Contact Record" src="https://github.com/user-attachments/assets/753c3a1d-b124-492d-923f-1206349fcbe3" /> |
+| Form submission activity |<img width="1916" height="1072" alt="Contact Record Form Submission Activity" src="https://github.com/user-attachments/assets/874a1ce5-31f0-4706-a609-70d58419ceb0" /> |
+| ChatGPT cannot find the contact | <img width="1917" height="1077" alt="Chatgpt Prompt paste screenshot" src="https://github.com/user-attachments/assets/891a7efa-1204-4cde-8f1a-3d6f02ef6547" /> |
+| Single screenshot: contact, website form and AI |<img width="1917" height="1077" alt="Contact Record Chatgpt and Website Form" src="https://github.com/user-attachments/assets/c8720231-f49b-4fdc-ae92-2059725ebb5d" /> |
+| HubSpot contact and AI side by side |<img width="1917" height="1077" alt="Side by Side Screenshot" src="https://github.com/user-attachments/assets/d77377bc-04da-4072-9040-58ae273a530e" /> |
 
 ## The AI Prompt Used
 
